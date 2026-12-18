@@ -1043,6 +1043,75 @@ color: #3ba666;
 			height: 100%;
 		}
 
+/* Software page: click-to-open package tiles */
+
+	.pkgs {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+		gap: 1.5em;
+		align-items: start;
+		margin: 0 0 3em 0;
+	}
+
+	.wrapper.style2 .title + .pkgs {
+		margin-top: 2em;
+	}
+
+	.pkg {
+		border: 1px solid rgba(144, 144, 144, 0.25);
+		border-radius: 8px;
+	}
+
+		.pkg summary {
+			cursor: pointer;
+			list-style: none;
+			padding: 1.5em 1em 1em;
+			text-align: center;
+		}
+
+		.pkg summary::-webkit-details-marker {
+			display: none;
+		}
+
+		.pkg summary:hover, .pkg[open] summary {
+			color: #3ba666;
+		}
+
+		.pkg summary img {
+			display: block;
+			height: 6rem;
+			max-width: 100%;
+			margin: 0 auto 0.75em;
+			object-fit: contain;
+		}
+
+		.pkg summary span:after {
+			border: solid currentColor;
+			border-width: 0 2px 2px 0;
+			content: '';
+			display: inline-block;
+			height: 0.4em;
+			margin-left: 0.6em;
+			transform: rotate(45deg);
+			vertical-align: 0.2em;
+			width: 0.4em;
+		}
+
+		.pkg[open] summary span:after {
+			transform: rotate(225deg);
+			vertical-align: 0;
+		}
+
+		.pkg-body {
+			font-size: 0.8em;
+			line-height: 1.5em;
+			padding: 0 1.25em 1.25em;
+			text-align: left;
+		}
+
+			.pkg-body p {
+				margin: 0 0 0.75em 0;
+			}
 
 /* Footer */
 

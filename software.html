@@ -52,169 +52,109 @@
 				<header>
 					<h2>Software</h2>
 					<h5>
-						We aim to make as much of the software we write as possible both open-source and easily accessible. Below, one can find 
-						<a href="https://github.com/mayhallgroup"> <u>github</u></a> repositories associated with different projects that are either underway,
-						or have been published. If the desired code can't be found, feel free to contact us. 
+						We aim to make as much of our software as possible open-source and easy to use. Click a package to see what it does. More can be found on the
+						<a href="https://github.com/mayhallgroup"><u>group GitHub page</u></a>. PauliOperators.jl and DBF.jl can be installed through the
+						<a href="https://github.com/mayhallgroup/MayhallJuliaRegistry"><u>group package registry</u></a>. If you can't find the code you are looking for, feel free to contact us.
 					</h5>
 				</header>
-				<div class="row">
-					<section class="feature 4u 12u$(small)">
-						<!--<h3 class="title"><a href="https://github.com/mayhallgroup/adapt-vqe">ADAPT-VQE</a></h3>-->
-						<a class='button alt' href="https://github.com/nmayhall-vt/FermiCG">FermiCG</a>
-						<h3 class="title"></h3>
-						<h6>FermiCG ("Fermionic Course-Graining") is a code for computing high-accuracy electronic states for molecular systems in a tensor product state (TPS) basis. Unlike in the traditional Slater determinant basis, a TPS basis can be chosen such that each basis vector has a considerable amount of electron correlation already included. As a result, the exact wavefunction in this basis can be considerably more compact. This increased compactness comes at the cost of a significant increase in complexity for determining matrix elements. So far, we have implemented multiple approach for discovering highly accurate wavefunctions in this TPS basis. This package includes: 
-							The repository found contains the code used to generate the results for publications:
-              <div class="entry-content">
-							<ul>
-								<li><p><b>Generalization of the tensor product selected CI method for molecular excited states</b>
-									<br />
-									Nicole M. Braunscheidel, Vibin Abraham, Nicholas J. Mayhall
-									<br />
-									<i>Preprint</i>, (2023): 
-									<a href=https://arxiv.org/abs/2303.02232>preprint</a>
-									</p>
-								</li>
-                <li><p><b> Coupled electron pair-type approximations for tensor product state wavefunctions</b>
-									<br />
-									Vibin Abraham and Nicholas J. Mayhall
-									<br />
-									<i>Journal of Chemical Theory and Computation</i> 18, 4856  (2022): 
-									<a href=https://pubs.acs.org/doi/10.1021/acs.jctc.2c00589>article</a>
-									<a>|</a>
-									<a href=https://arxiv.org/abs/2206.02333>preprint</a>
-									</p>
-								</li>
-								<li><p><b>Selected Configuration Interaction in a Basis of Cluster State Tensor Products</b><br />
-									Vibin Abraham and Nicholas J. Mayhall 
-									<br />
-									<i>Journal of Chemical Theory and Computation</i>, 16, 6098-6113 (2020): 
-									<a href=https://pubs.acs.org/doi/10.1021/acs.jctc.0c00141>article</a>
-										<a>|</a>
-									<a href=https://arxiv.org/abs/2002.03107>preprint</a></p>
-                </li>
-							</ul>
+				<div class="pkgs">
+					<details class="pkg">
+						<summary><img src="images/paulioperators_logo.svg" alt="" /><span>PauliOperators.jl</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Julia</b></b></p>
+							<p>Fast manipulation of Pauli operators and quantum states on up to 128 qubits. Operators are stored as pairs of bitstrings, so products, commutators, and rotations reduce to cheap bitwise operations. This is the foundation for our Pauli propagation work.</p>
+							<p><a href="https://github.com/nmayhall/PauliOperators.jl"><u>code</u></a> <a>|</a> <a href="https://nmayhall.github.io/PauliOperators.jl/dev/"><u>documentation</u></a></p>
 						</div>
-						</h6>
-					</section>
-					<section class="feature 4u 12u$(small)">
-						<!--<h3 class="title"><a href="https://github.com/mayhallgroup/adapt-vqe">ADAPT-VQE</a></h3>-->
-						<a class='button alt' href="https://github.com/mayhallgroup/adapt-vqe">ADAPT-VQE</a>
-						<h3 class="title"></h3>
-						<h6> This code uses uses PySCF for molecular integrals and OpenFermion for forming the fermion-qubit mapping. 
-							This is a noise free implementation which uses direct exponentiation of Pauli operators in the full Hilbert space. 
-							As such, the code is limited to about 6 spatial orbitals. 
-							For product form ansatze, an efficient recursive gradient algorithm is used for faster quasi-Newton optimization. 
-							The repository found contains the code used to generate the results for publications:
-						<div class="entry-content">
-							<ul>
-								<li><p><b>An adaptive variational algorithm for exact molecular simulations on a quantum computer</b><br />
-									Harper R. Grimsley, Sophia E. Economou, Edwin Barnes, N. J. Mayhall<br />
-									<i>Nature Communications</i>, 10, 3007, (2019): 
-									<a href=https://www.nature.com/articles/s41467-019-10988-2?utm_source=other_website&utm_medium=display&utm_content=leaderboard&utm_campaign=JRCN_2_LW_X-moldailyfeed&error=cookies_not_supported&code=55be89d0-c3c3-4c68-aee9-7424ed20999f>article</a>
-										<a>|</a>
-									<a href=https://arxiv.org/abs/1812.11173>preprint</a>
-									</p></li>
-							</ul>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_dbf.svg" alt="" /><span>DBF.jl</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Julia</b></b></p>
+							<p>Double bracket flow methods for diagonalizing Hamiltonians and finding ground states. DBF.jl works in the Heisenberg picture: it transforms the Hamiltonian rather than the state, and truncates small terms to stay compact. It also includes an ADAPT-VQE implementation. Built on PauliOperators.jl.</p>
+							<p><a href="https://github.com/nmayhall/DBF.jl"><u>code</u></a> <a>|</a> <a href="https://doi.org/10.1103/kq3v-whcq"><u>related paper</u></a> <a>|</a> <a href="https://arxiv.org/abs/2511.21651"><u>preprint</u></a></p>
 						</div>
-						</h6>
-					</section>
-					<section class="feature 4u$ 12u$(small)">
-						<a class='button alt' href="https://github.com/mayhallgroup/ctrlq">CtrlQ</a>
-						<!--<h3 class="title"><a href="6634_notes.pdf"></a></h3>-->
-						<h3 class="title"></h3>
-						<h6> 
-							CtrlQ is an open-source tool designed to simulate a gate-free state preparation on a Transmon qubit device using analog control pulses. 
-							The analog control pulses can be variationally shaped to drive an initial state to a target state in the framework of ctrl-VQE. 
-							In molecular systems, ctrl-VQE can be used to drive the initial Hartree Fock state to the full configuration interaction (FCI) state with substantial pulse duration speedups as compared to a gate-based compilation.
-							The control quantum program (CtrlQ) is written in python with bindings to C++ codes for highly efficient time-evolution of quantum systems either using an ordinary-differential-equation or the Suzuki-Trotter expansion.
-							The repository found contains the code used to generate the results for publications:
-						<div class="entry-content">
-							<ul>
-								<li><p><b>Gate-free state preparation for fast variational quantum eigensolver simulations: ctrl-VQE</b><br />
-									Oinam Romesh Meitei<sup>*</sup>, Bryan T. Gard<sup>*</sup>, George S. Barron, David P. Pappas, Sophia E. Economou, Edwin Barnes, Nicholas J. Mayhall
-									<br />
-									<i>Submitted</i>, (2020): 
-									<a href=https://arxiv.org/abs/2008.04302>preprint</a>
-									<sup>*</sup>Co-first authors
-									</p>
-								</li>
-
-							</ul>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/tpschem_logo.png" alt="" /><span>TPSChem.jl</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Julia</b></b></p>
+							<p>High-accuracy electronic structure in a basis of tensor product states. TPSChem.jl includes cluster mean-field (CMF), PT2 and CEPA corrections, tensor product selected CI (TPSCI), and Tucker-compressed wavefunctions (SPT). It brings the earlier FermiCG family of packages together in one place.</p>
+							<p><a href="https://github.com/nmayhall/TPSChem.jl"><u>code</u></a> <a>|</a> <a href="https://pubs.acs.org/doi/10.1021/acs.jctc.0c00141"><u>TPSCI paper</u></a> <a>|</a> <a href="https://pubs.acs.org/doi/10.1021/acs.jctc.2c00589"><u>CEPA paper</u></a> <a>|</a> <a href="https://pubs.acs.org/doi/full/10.1021/acs.jpca.3c03161"><u>excited states</u></a></p>
 						</div>
-						</h6>
-					</section>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_tpschemvis.svg" alt="" /><span>TPSChemVIS</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Python desktop app</b></b></p>
+							<p>A graphical interface for TPSChem.jl, developed by Arnab Bachhar. Start from a PySCF checkpoint, view orbitals in 3D, assign them to clusters, then run CMF and TPSCI calculations and analyze the results without writing a script.</p>
+							<p><a href="https://github.com/arnab82/TPSChemVIS"><u>code</u></a> <a>|</a> <a href="https://arnab82.github.io/TPSChemVIS"><u>website</u></a></p>
+						</div>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_adapt.svg" alt="" /><span>ADAPT-VQE</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Python</b></b></p>
+							<p>The simulation code behind the original ADAPT-VQE paper. It is noise-free, works in the full Hilbert space, and uses PySCF for integrals and OpenFermion for qubit mappings, so it is best suited to small molecules.</p>
+							<p><a href="https://github.com/mayhallgroup/adapt-vqe"><u>code</u></a> <a>|</a> <a href="https://www.nature.com/articles/s41467-019-10988-2"><u>paper</u></a> <a>|</a> <a href="https://arxiv.org/abs/1812.11173"><u>preprint</u></a></p>
+						</div>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_ctrlq.svg" alt="" /><span>CtrlQ</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Python / C++</b></b></p>
+							<p>Simulates gate-free state preparation on transmon devices with variationally shaped control pulses, as used in ctrl-VQE.</p>
+							<p><a href="https://github.com/mayhallgroup/ctrlq"><u>code</u></a> <a>|</a> <a href="https://ctrlq.readthedocs.io"><u>documentation</u></a> <a>|</a> <a href="https://www.nature.com/articles/s41534-021-00493-0"><u>paper</u></a></p>
+						</div>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_orbitalpartitioning.svg" alt="" /><span>OrbitalPartitioning</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Python</b></b></p>
+							<p>A small set of SVD-based tools for splitting orbital spaces into fragments and environments. It needs only NumPy and SciPy, so it works with any electronic structure package.</p>
+							<p><a href="https://github.com/nmayhall-vt/OrbitalPartitioning"><u>code</u></a></p>
+						</div>
+					</details>
 				</div>
-				<div class="row">
-					<section class="feature 4u 12u$(small)">
-						<a class='button alt' href="https://github.com/mayhallgroup/psi4fockci">Fock Space CI (DETCI)</a>
-						<!--<h3 class="title"><a href="6634_notes.pdf"></a></h3>-->
-						<h3 class="title"></h3>
-						<h6> 
-						This code uses presents and interface to use the RAS-CI functionality of the DETCI module in PSI4 to create the target configuration spaces for the various Fock-CI methods. 
-						As a string-based implementation, this code is general for arbitrary numbers of spin-flips/IPs/EAs, but comes at the cost of a larger computational overhead, including
-						string based indexing, and full two-electron integral storage. This repository contains the code used to generate the results for publications:
-						<div class="entry-content">
-							<ul>
-									<li><p><b>A Combined Spin-Flip and IP/EA Approach for Handling Spin and Spatial Degeneracies: Application to Double Exchange Systems</b><br />
-										Shannon E. Houck, N. J. Mayhall<br />
-										<i>Journal of Chemical Theory and Computation</i>,  15, 2278-2290 (2019): 
-										<a href=https://pubs.acs.org/doi/abs/10.1021/acs.jctc.8b01268>article</a>
-										<a>|</a>
-										<a href=https://chemrxiv.org/articles/A_Combined_Spin-Flip_and_IP_EA_Approach_for_Handling_Spin_and_Spatial_Degeneracies_Application_to_Double_Exchange_Systems/7445939/1>preprint</a></p></li>
-
-							</ul>
+				<h3 class="title">Older and paper-specific codes</h3>
+				<div class="pkgs">
+					<details class="pkg">
+						<summary><img src="images/tpschem_logo.png" alt="" /><span>FermiCG</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Julia</b></b></p>
+							<p>Tensor product state methods, now consolidated into TPSChem.jl.</p>
+							<p><a href="https://github.com/nmayhall-vt/FermiCG"><u>code</u></a> <a>|</a> <a href="https://nmayhall-vt.github.io/FermiCG/"><u>documentation</u></a> <a>|</a> <a href="https://github.com/nmayhall-vt/FermiCG-data"><u>example data</u></a></p>
 						</div>
-						</h6>
-					</section>
-
-
-
-					<section class="feature 4u 12u$(small)">
-						<a class='button alt' href="https://github.com/mayhallgroup/nbody_tucker">n-body Tucker</a>
-						<h3 class="title"></h3>
-						<h6> This code implements the n-body Tucker approach for isotropic Heisenberg spin Hamiltonians.
-							The repository found contains the code used to generate the results for publications:
-						<div class="entry-content">
-							<ul>
-								<li><p><b>Using higher-order singular value decomposition to define weakly coupled and strongly correlated cluster states: the n-body Tucker approximation</b><br />
-									N. J. Mayhall<br />
-									<i>Journal of Chemical Theory and Computation</i>,  13, 4818-4828, (2017): 
-									<a href=http://pubs.acs.org/doi/abs/10.1021/acs.jctc.7b00696>article</a></p></li>
-							</ul>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_fockci.svg" alt="" /><span>psi4fockci</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Python</b></b></p>
+							<p>Spin-flip and IP/EA Fock-space CI through the DETCI module in Psi4.</p>
+							<p><a href="https://github.com/mayhallgroup/psi4fockci"><u>code</u></a> <a>|</a> <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jctc.8b01268"><u>paper</u></a></p>
 						</div>
-						</h6>
-					</section>
-					<section class="feature 4u 12u$(small)">
-						<a class='button alt' href="https://github.com/mayhallgroup/PsiEmbed">PsiEmbed</a>
-						<h3 class="title"></h3>
-						<h6> This code implements the interface to both PSI4 and PySCF for performing WFT-in-DFT projection based embedding 
-							methods described in the following publications:
-						<div class="entry-content">
-							<ul>
-								<li><p><b>Simple and efficient truncation of virtual spaces in embedded wave functions via concentric localization</b><br />
-									Daniel Claudino, N. J. Mayhall<br />
-									<i>Journal of Chemical Theory and Computation</i>, 15, 6085-6096 (2019): 
-									<a href=http://dx.doi.org/10.1021/acs.jctc.9b00682>article</a>
-									<a>|</a>
-									<a href=https://chemrxiv.org/articles/Simple_and_Efficient_Truncation_of_Virtual_Spaces_in_Embedded_Wave_Functions_via_Concentric_Localization/8846108/2>preprint</a></p></li>
-								<li><p><b>Automatic Partition of Orbital Spaces Based on Singular Value Decomposition in the Context of Embedding Theories</b><br />
-									Daniel Claudino, N. J. Mayhall<br />
-									<i>Journal of Chemical Theory and Computation</i>,  15, 1053-1064 (2019): 
-									<a href=http://pubs.acs.org/doi/10.1021/acs.jctc.8b01112>article</a>
-									<a>|</a>
-									<a href=https://chemrxiv.org/articles/Automatic_Partition_of_Orbital_Spaces_Based_on_Singular_Value_Decomposition_in_the_Context_of_Embedding_Theories/7277045/2>preprint</a></p></li>
-
-							</ul>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_psiembed.svg" alt="" /><span>PsiEmbed</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Python</b></b></p>
+							<p>Projection-based WFT-in-DFT embedding with Psi4 and PySCF.</p>
+							<p><a href="https://github.com/mayhallgroup/PsiEmbed"><u>code</u></a> <a>|</a> <a href="http://dx.doi.org/10.1021/acs.jctc.9b00682"><u>paper 1</u></a> <a>|</a> <a href="http://pubs.acs.org/doi/10.1021/acs.jctc.8b01112"><u>paper 2</u></a></p>
 						</div>
-						</h6>
-					</section>
+					</details>
+					<details class="pkg">
+						<summary><img src="images/logo_nbody_tucker.svg" alt="" /><span>nbody_tucker</span></summary>
+						<div class="pkg-body">
+							<p><b><b>Python</b></b></p>
+							<p>The n-body Tucker approximation for Heisenberg spin lattices.</p>
+							<p><a href="https://github.com/mayhallgroup/nbody_tucker"><u>code</u></a> <a>|</a> <a href="http://pubs.acs.org/doi/abs/10.1021/acs.jctc.7b00696"><u>paper</u></a></p>
+						</div>
+					</details>
 				</div>
-				<footer>
-				</footer>
 			</div>
 		</section>
+
+		<footer id="footer2">
+			Mayhall Group <br> Department of Chemistry<br>Indiana University • Bloomington, IN 47401
+		</footer>
 	</body>
 </html>
-<footer id="footer2">
-	Mayhall Group <br> Department of Chemistry<br>Indiana University • Bloomington, IN 47401
-</footer>

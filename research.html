@@ -50,102 +50,138 @@
 		<section id="two" class="wrapper style2 align-center">
 			<div class="container">
 				<header>
-					<h2>Research Projects</h2>
+					<h2>Research</h2>
 					<h5>
-						Critical problems in all areas of chemistry benefit from a microscopic understanding of structure and mechanism. 
-						Computational chemistry provides an exceptionally detail-rich glance into the inner workings of molecular events. 
-						Our research activities focus primarily on the development of novel quantum chemistry methods and the application 
-						of these methods to investigate the chemical foundations of renewable energy sources and quantum technologies.
+						We develop methods for simulating quantum systems that are hard to simulate: strongly correlated molecules, materials, and magnets.
+						Our work runs on both classical and quantum computers, and ideas increasingly move between the two.
+						Most of our methods are available as <a href="software.html"><u>open-source software</u></a>, and a full list of papers is on the <a href="publications.html"><u>publications</u></a> page.
 					</h5>
 				</header>
 				<div class="row">
 					<section class="feature 6u 12u$(small)">
-						<img class="image fit" src="images/adapt2.png" alt="" />
-						<h3 class="title">Quantum Algorithms for Chemistry</h3>
-						<h5>
-							Quantum computing offers the exciting possibility of side-stepping the exponential scaling associated with simulating chemistry systems at the quantum level.
-							However, in order to achieve this, new algorithms which can run on quantum devices need to be developed and tested. 
-							We are working on developing adaptive quantum algorithms, specifically focused on realizing improved molecular simulations on quantum hardware. 
-						</h5>
+						<img class="image fit" src="images/pauli_propagation.svg" alt="Pauli strings branch, small terms are dropped, and the energy settles into the ground state" />
+						<h3 class="title">Ground states from Pauli propagation</h3>
+						<h5>Pauli propagation was developed to simulate quantum circuits on classical computers: rather than evolving a wavefunction, one evolves the operator and discards the terms that matter least.
+ We are turning this idea into a practical tool for many-body physics and chemistry. Our variational double bracket flow (vDBF) method uses it to estimate ground state energies of strongly correlated systems,
+ including Heisenberg and Hubbard lattices of up to 128 qubits and the &pi; electrons of hexabenzocoronene.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="https://doi.org/10.1103/kq3v-whcq"><u>Pauli propagation enables fast classical simulation of strongly correlated quantum systems</u></a> (PRX Quantum, 2026)</li>
+							</ul>
+						</h6>
 					</section>
 					<section class="feature 6u$ 12u$(small)">
-						<!--
-							<img class="image fit"  title="n-body Tucker decomposition" src="images/nbody_tucker.png" />
-						-->
-						<img class="image fit"  title="TPSCI" src="images/tps.jpg" />
-						<h3 class="title">Tensor product wavefunction approximations</h3>
-						<h5>
-							<!--
-							-->
-							We work on developing new tools to 
-							efficiently model systems containing strongly correlated electrons.
-							One approach to this problem is to consider tensor decompositions as a way to decrease the complexity of representing strongly correlated systems. 
-							In <a href="http://pubs.acs.org/doi/abs/10.1021/acs.jctc.7b00696">an initial study</a>, we have developed a strategy based on the Tucker decomposition
-							to approximate a system of semi-separable clusters in a quickly converging series of <em>n</em>-body terms.
-						</h5>
+						<img class="image fit" src="images/magnon_dispersion.svg" alt="A real-time spin correlator, and the magnon dispersion curve it encodes" />
+						<h3 class="title">Quantum dynamics and excitation spectra</h3>
+						<h5>How a quantum system moves tells us what its excitations are. In a magnet, for example, real-time spin correlations encode the magnon spectrum that neutron scattering measures.
+ We use Pauli propagation to compute these correlations classically, extending them to longer times and combining them with neural quantum states to reach two-dimensional and frustrated magnets.
+ We also design quantum algorithms for real-time evolution and for periodically driven systems.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="https://arxiv.org/abs/2612.17286"><u>Sampling Pauli-propagated operators with neural quantum states: real-time correlations and excitation spectra of 2D quantum magnets</u></a> (preprint, 2026)</li>
+							<li><a href="https://arxiv.org/abs/2607.24924"><u>Efficient computation of real-time correlators using Pauli propagation</u></a> (preprint, 2026)</li>
+							<li><a href="https://arxiv.org/abs/2603.02305"><u>TIMES-ADAPT: real-time evolution in low-energy subspaces using fixed-depth circuits</u></a> (preprint, 2026)</li>
+							<li><a href="https://quantum-journal.org/papers/q-2026-10-23-2247/"><u>Floquet-ADAPT-VQE</u></a> (Quantum, 2026)</li>
+							</ul>
+						</h6>
 					</section>
 					<section class="feature 6u 12u$(small)">
-						<img class="image fit" src="images/sfea2.png" alt="" />
-						<h3 class="title">Fock-space CI methods</h3>
-						<h5>
-							Entangled electrons in molecular magnets, strongly correlated transition metal catalysts, 
-							many of our most important problems are not easily modelled with conventional quantum chemistry. 
-							We have an ongoing interest in the use of the spin-flip framework (pioneered by Anna Krylov at USC) for describing several 
-							types of strongly correlated systems within a single reference formalism. 
-						</h5>
+						<img class="image fit" src="images/adapt_growth.svg" alt="An operator picked from a pool and added to the end of a growing circuit" />
+						<h3 class="title">Adaptive quantum algorithms</h3>
+						<h5>Quantum computers could avoid the exponential cost of simulating chemistry exactly, but only if the circuits are short enough to run. ADAPT-VQE, which we introduced with the Economou and Barnes groups at Virginia Tech, lets the problem itself
+ decide how the circuit is built, one operator at a time. Together we continue to reduce its circuit depth and measurement cost, tailor it to hardware connectivity, and extend it
+ beyond ground states to thermal states, excited states, periodically driven systems, and real-time dynamics.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="https://www.nature.com/articles/s41467-019-10988-2"><u>An adaptive variational algorithm for exact molecular simulations on a quantum computer</u></a> (Nature Communications, 2019)</li>
+							<li><a href="https://www.nature.com/articles/s41534-025-01039-4"><u>Reducing the resources required by ADAPT-VQE</u></a> (npj Quantum Information, 2025)</li>
+							<li><a href="https://arxiv.org/abs/2601.20681"><u>Co-designed adaptive quantum state preparation protocols</u></a> (preprint, 2026)</li>
+							<li><a href="https://arxiv.org/abs/2503.14490"><u>TEPID-ADAPT: low-temperature Gibbs states and low-lying eigenstates</u></a> (preprint, 2025)</li>
+							</ul>
+						</h6>
 					</section>
 					<section class="feature 6u$ 12u$(small)">
-						<img class="image fit" src="images/smm.gif" alt="Schematic of three SMM nuclear spins coupled coupled to a superconducting cavity resonator. 
-							    The SMMs are placed at antinodes of the resonator’s electric field." />
-						<h3 class="title">Materials for Qubits</h3>
-						<h5>
-							Unlike in traditional (classical) computing where the devices are largely determined by material properties,
-							the small sizes of quantum bits, means that the device performance will be determined by both material <i>and</i> molecular properties. 
-							We are interested in developing methods and running simulations for understanding which chemical characteristics (and to what extent) affect the performance of single molecule magnets for quantum information purposes.
-						</h5>
+						<img class="image fit" src="images/quantum_krylov.svg" alt="Time-evolved states define small matrices whose eigenvalues give energies" />
+						<h3 class="title">Quantum Krylov methods</h3>
+						<h5>Quantum Krylov subspace diagonalization is a promising approach for early fault-tolerant quantum computers. It extracts molecular energies from a set of time-evolved states, using shallower circuits than quantum phase estimation and no variational optimization.
+ The weak point is the classical step that follows, where measurement noise can be amplified into badly wrong energies. We develop classical post-processing methods that make this step reliable:
+ STAIR tests each energy against its own noise, and CURE-QKSD makes large time steps usable, which shrinks the number of states needed.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="https://arxiv.org/abs/2612.12031"><u>As low as possible, but no lower: reliable ground-state energies from noisy quantum Krylov subspace diagonalization</u></a> (preprint, 2026)</li>
+							<li><a href="https://arxiv.org/abs/2611.14214"><u>Classical phase unwrapping enables large-time-step unitary quantum Krylov subspace diagonalization</u></a> (preprint, 2026)</li>
+							</ul>
+						</h6>
 					</section>
 					<section class="feature 6u 12u$(small)">
-						<img href="http://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00545" class="image fit" src="images/singlet-fission1.png" alt="" />
-						<h3 class="title">Excited states in molecular materials</h3>
-						<h5>
-							We work on developing computational techniques to understand the detailed structure and mechanisms which 
-							characterize such photoactive molecular materials, in an effort to design new materials
-							with tailored photophysics.
-							In one  <a href="http://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00545">recent approach</a>, we have used single-excitation wavefunctions (low-cost)
-							to characterize multiexcitons in organic chromophore clusters. This approach works by establishing a one-to-one relationship between the elements
-							of a Bloch-effective Hamiltonian obtained from one spin-flip calculations and a simple Heisenberg spin lattice. 				
-						</h5>
+						<img class="image fit" src="images/tensor_product_states.svg" alt="A molecule divided into clusters, each with its own local states" />
+						<h3 class="title">Tensor product states for strongly correlated molecules</h3>
+						<h5>Many important molecules, such as multi-metal complexes and interacting chromophores, have strongly correlated electrons that are poorly described by a single electron configuration.
+ We divide the molecule into clusters, solve each one accurately, and build the full wavefunction from products of these correlated cluster states. The result is more compact, and also easier to interpret chemically.
+ Our tensor product selected CI (TPSCI) method treats ground and excited states, and we have recently used it to compute magnetic exchange couplings in transition metal complexes.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="https://pubs.acs.org/doi/full/10.1021/acs.jctc.5c01817"><u>Computing exchange coupling constants in transition metal complexes with TPSCI</u></a> (JCTC, 2026)</li>
+							<li><a href="https://pubs.rsc.org/en/Content/ArticleLanding/2024/FD/D4FD00049H"><u>Accurate and interpretable representation of correlated electronic structure via TPSCI</u></a> (Faraday Discussions, 2024)</li>
+							<li><a href="https://pubs.acs.org/doi/10.1021/acs.jpca.4c03914"><u>Restricted open-shell cluster mean-field theory</u></a> (J. Phys. Chem. A, 2024)</li>
+							</ul>
+						</h6>
+					</section>
+					<section class="feature 6u$ 12u$(small)">
+						<img class="image fit" src="images/downfolding.svg" alt="A fragment in its environment, and a large Hamiltonian folded down to a small effective one" />
+						<h3 class="title">Embedding and downfolding</h3>
+						<h5>Often only a small part of a molecule, or a small set of its orbitals, needs the most accurate treatment. Embedding methods treat that part with a high-level method inside a cheaper description of its surroundings,
+ and downfolding compresses the effect of the remaining orbitals into a smaller effective Hamiltonian. We develop automatic ways to choose the important orbitals, and we have shown that downfolded Hamiltonians
+ can improve the accuracy of quantum simulations without increasing the load on the quantum processor.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="https://pubs.acs.org/doi/10.1021/acs.jctc.5c00896"><u>Qubit-efficient quantum chemistry with ADAPT-VQE and double unitary downfolding</u></a> (JCTC, 2025)</li>
+							<li><a href="http://dx.doi.org/10.1021/acs.jctc.9b00682"><u>Simple and efficient truncation of virtual spaces in embedded wave functions via concentric localization</u></a> (JCTC, 2019)</li>
+							<li><a href="http://pubs.acs.org/doi/10.1021/acs.jctc.8b01112"><u>Automatic partition of orbital spaces based on singular value decomposition</u></a> (JCTC, 2019)</li>
+							</ul>
+						</h6>
 					</section>
 					<section class="feature 6u 12u$(small)">
-						<img class="image fit" src="images/large_molecule.jpg" alt="" />
-						<h3 class="title">Efficient calculations of large molecules</h3>
-						<h5>
-							Accurate quantum chemistry is difficult to apply to large molecules because the 
-							calculations quickly become too computationally demanding. 
-							Approaches to solve this problem can often be divided into two categories: 
-							Local orbital methods and Fragment-based methods. 
-							Local orbital methods are more rigorous and have better error management, 
-							but can be much more complicated and are often slow to crossover (become
-							faster than conventional calculations).
-							Fragment-based methods are much more simple, and can lead to quite accurate results,
-							without the complexity overhead required to rewrite electron correlation methods 
-							like CCSD(T). However, these methods rely more on heuristics than well-controlled approximations,
-							and thus error management is more of a problem. 
-							We have had an interest in these fragment-based approaches for some time. Two of our methods are described in the following papers: 
-							<a href=http://pubs.acs.org/doi/abs/10.1021/ct200033b>MIM</a>, and
-							<a href=http://pubs.acs.org/doi/abs/10.1021/ct300366e>MOB</a>.
-						</h5>
+						<img class="image fit" src="images/control_pulses.svg" alt="The ctrl-VQE loop: a control pulse drives a qubit, the energy is measured, and the pulse is reshaped to lower it" />
+						<h3 class="title">Pulse-level VQE for molecules</h3>
+						<h5>The variational quantum eigensolver (VQE) finds a molecule's ground state by adjusting a quantum circuit until the measured energy is as low as possible. Those circuits are ultimately compiled into analog control pulses.
+ Our ctrl-VQE approach skips the circuit and optimizes the pulses themselves to minimize the energy, which can prepare molecular states much faster and so leaves less time for errors to accumulate.
+ We study how best to parameterize and optimize the pulses, how leakage out of the qubit space affects the energy, and how quickly states can be prepared on different devices, including transmons and silicon spin qubits.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="https://www.nature.com/articles/s41534-025-01027-8"><u>Minimal evolution times for fast, pulse-based state preparation in silicon spin qubits</u></a> (npj Quantum Information, 2025)</li>
+							<li><a href="https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.23.024036"><u>Parameterization and optimizability of pulse-level VQEs</u></a> (Phys. Rev. Applied, 2025)</li>
+							<li><a href="https://www.nature.com/articles/s41534-021-00493-0"><u>Gate-free state preparation for fast variational quantum eigensolver simulations</u></a> (npj Quantum Information, 2021)</li>
+							</ul>
+						</h6>
+					</section>
+					<section class="feature 6u$ 12u$(small)">
+						<img class="image fit" src="images/fragmentation.svg" alt="Scissors cutting a large molecule into overlapping, color-coded fragments" />
+						<h3 class="title">Fragmentation methods for large molecules</h3>
+						<h5>Accurate quantum chemistry quickly becomes too expensive as molecules grow. Fragment-based methods recover much of that accuracy by combining many small calculations on overlapping pieces of the molecule.
+ This is a long-standing interest of ours, going back to the Molecules-in-Molecules (MIM) and Many-Overlapping-Body (MOB) methods, and we continue to work on it with Krishnan Raghavachari's group here at Indiana University.</h5>
+						<h6><b>Selected papers</b>
+							<ul>
+							<li><a href="http://pubs.acs.org/doi/abs/10.1021/ct200033b"><u>Molecules-in-Molecules: a hybrid-energy fragmentation approach</u></a> (JCTC, 2011)</li>
+							<li><a href="http://pubs.acs.org/doi/abs/10.1021/ct300366e"><u>Many-Overlapping-Body (MOB) expansion</u></a> (JCTC, 2012)</li>
+							<li><a href="https://pubs.acs.org/doi/10.1021/acs.jctc.2c00584"><u>ONIOM with charge transfer corrections</u></a> (JCTC, 2022)</li>
+							</ul>
+						</h6>
 					</section>
 				</div>
-				<footer>
-				</footer>
+				<h3 class="title">Earlier directions</h3>
+				<h5>
+					<ul>
+						<li><a href="https://pubs.acs.org/doi/abs/10.1021/acs.jctc.8b01268"><u>Spin-flip and Fock-space CI</u></a> for spin and spatial degeneracies</li>
+						<li><a href="https://pubs.acs.org/doi/10.1021/acs.jpclett.1c03217"><u>Singlet fission</u></a> and multiexciton states in organic chromophores</li>
+						<li><a href="https://pubs.acs.org/doi/10.1021/acs.jpca.9b03708"><u>Single-molecule magnets</u></a> as candidate materials for qubits</li>
+					</ul>
+				</h5>
 			</div>
 		</section>
 
+		<footer id="footer2">
+			Mayhall Group <br> Department of Chemistry<br>Indiana University • Bloomington, IN 47401
+		</footer>
 	</body>
-	<a href=notes.html>notes</a>
 </html>
-
-<footer id="footer2">
-	Mayhall Group <br> Department of Chemistry<br>Indiana University • Bloomington, IN 47401
-</footer>
