@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img">
+  <title>STAIR</title>
+  <desc>Descending energy estimates stop at a highlighted point with a jackknife error bar.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 21H37V51H63V77H93" stroke="#3c6964" stroke-width="10"/>
+    <g fill="#63a69f" stroke="white" stroke-width="3">
+      <circle cx="12" cy="21" r="8"/>
+      <circle cx="37" cy="51" r="8"/>
+      <circle cx="63" cy="77" r="8"/>
+    </g>
+    <path d="M93 53V101M84 53H102M84 101H102" stroke="#f2594b" stroke-width="5"/>
+    <circle cx="93" cy="77" r="13" fill="#f2594b" stroke="white" stroke-width="3"/>
+    <circle cx="93" cy="77" r="4" fill="white"/>
+  </g>
+</svg>
