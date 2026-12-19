@@ -100,12 +100,12 @@
 							</ul>
 						</h6>
 					</section>
-					<section class="feature 6u$ 12u$(small)">
-						<img class="image fit" src="images/quantum_krylov.svg" alt="Time-evolved states define small matrices whose eigenvalues give energies" />
+					<section id="quantum-krylov" class="feature 6u$ 12u$(small)" style="scroll-margin-top: 4em">
+						<img class="image fit" src="images/quantum_krylov.svg" alt="Equally spaced time evolution gives Toeplitz matrices H and S with constant entries along each diagonal. Their generalized eigenvalues estimate the energies." />
 						<h3 class="title">Quantum Krylov methods</h3>
-						<h5>Quantum Krylov subspace diagonalization is a promising approach for early fault-tolerant quantum computers. It extracts molecular energies from a set of time-evolved states, using shallower circuits than quantum phase estimation and no variational optimization.
- The weak point is the classical step that follows, where measurement noise can be amplified into badly wrong energies. We develop classical post-processing methods that make this step reliable:
- STAIR tests each energy against its own noise, and CURE-QKSD makes large time steps usable, which shrinks the number of states needed.</h5>
+						<h5>Quantum Krylov subspace diagonalization (QKSD) is a promising approach for early fault-tolerant quantum computers. It estimates the energy levels of quantum systems from time-evolved states, using shallower circuits than quantum phase estimation and avoiding variational optimization.
+ Its main challenge is on the classical side, where ill-conditioning can amplify measurement noise and produce catastrophic energy errors. We develop methods to improve these calculations.
+ STAIR uses jackknife noise estimates from measurement batches to select the rank of the projected generalized eigenvalue problem. CURE-QKSD resolves energy ambiguities at large time steps in unitary QKSD, enabling smaller, better-conditioned Krylov bases for a given accuracy.</h5>
 						<h6><b>Selected papers</b>
 							<ul>
 							<li><a href="https://arxiv.org/abs/2612.12031"><u>As low as possible, but no lower: reliable ground-state energies from noisy quantum Krylov subspace diagonalization</u></a> (preprint, 2026)</li>
